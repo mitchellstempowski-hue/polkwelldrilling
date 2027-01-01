@@ -40,11 +40,36 @@ form.lead input,form.lead select,form.lead textarea{width:100%;padding:11px;bord
 footer.site{background:var(--deep);color:#d9f2f7;padding:34px 0 90px;margin-top:40px;font-size:.93rem}
 footer.site a{color:#a5f3fc}
 .fbrand{font-weight:800;color:#fff;font-size:1.05rem}
-.sticky-call{display:none}
+
 @media(max-width:720px){
  .hero h1{font-size:1.7rem}
  nav.main{margin-left:0}
- .sticky-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30}
- .sticky-call a{flex:1;text-align:center;background:var(--accent);color:#1c1005;font-weight:800;padding:14px 6px;text-decoration:none;min-height:48px}
- .sticky-call a.alt{background:var(--teal);color:#fff}
+
+
+
 }
+
+/* Phase 2: form-first conversion */
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+body{padding-bottom:72px}
+body.sq-off{padding-bottom:0}
+#quote{scroll-margin-top:90px}
+#quote-end{scroll-margin-top:90px}
+.hd-call{font-weight:700;text-decoration:none;white-space:nowrap}
+.cta-alt{align-self:center;font-weight:600}
+.cta-alt a{font-weight:700}
+.hero .cta-alt{color:#fff}
+.hero .cta-alt a{color:#fff}
+.cta-band .cta-alt{color:#fff}
+.cta-band .cta-alt a{color:#fff}
+.sticky-quote{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;background:var(--deep);color:#fff;padding:10px 14px;min-height:60px;box-shadow:0 -2px 12px rgba(0,0,0,.18)}
+.sticky-quote .sq-text{margin:0;font-weight:600}
+.sticky-quote .sq-btn{padding:.55em 1.1em;min-height:44px}
+.sticky-quote .sq-call{color:#fff;font-weight:600}
+.sticky-quote .sq-call a{color:#fff;text-decoration:underline}
+.sticky-quote .sq-x{background:transparent;border:0;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;padding:6px 10px;min-height:44px;min-width:44px}
+@keyframes sq-in{from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}
+@media (prefers-reduced-motion: no-preference){.sticky-quote{animation:sq-in .45s cubic-bezier(.22,1,.36,1)}}
+@media (prefers-reduced-motion: reduce){.sticky-quote{animation:none;transition:none}}
+@media (max-width:640px){.sticky-quote .sq-text{display:none}}
+.quote{background:var(--mist);padding:36px 0;margin-top:36px}
